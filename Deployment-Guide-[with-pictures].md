@@ -15,9 +15,6 @@
 3. Change directory to `dock-http`:
     
     cd dock-http
- 
-
-4. Ensure you only have a `README.md` file both locally and in the remote repository.
 
 **Section II**
 
