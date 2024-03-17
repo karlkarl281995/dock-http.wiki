@@ -7,7 +7,12 @@
     
     git clone https://github.com/karlkarl281995/dock-http.git
 
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 
+dock-http w: pictures/git clone.png
+
+
+https://github.com/karlkarl281995/dock-http/blob/main/img/git-clone.png
     
 
 3. Change directory to `dock-http`:
