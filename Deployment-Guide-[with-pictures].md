@@ -3,17 +3,14 @@
 
 1. Fork the repository into your GitHub account: [dock-http](https://github.com/karlkarl281995/dock-http).
 
+
+
 2. Clone the repository into your local environment:
     
     git clone https://github.com/karlkarl281995/dock-http.git
 
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/git%20clone.png)
 
-dock-http w: pictures/git clone.png
-
-
-https://github.com/karlkarl281995/dock-http/blob/main/img/localhost,90.png
-    
 
 3. Change directory to `dock-http`:
     
@@ -35,6 +32,8 @@ https://github.com/karlkarl281995/dock-http/blob/main/img/localhost,90.png
 
     docker -v
     
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/Screen%20Shot%202024-03-13%20at%202.09.34%20PM.png)
+
 
 4. Create a Dockerfile:
     
@@ -49,28 +48,38 @@ https://github.com/karlkarl281995/dock-http/blob/main/img/localhost,90.png
 
     Save and exit (`:wq!`).
 
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/vi%20dockerfile.png)
+
 **Section III**
 
 7. Build the Docker image:
    
     docker build -t dock-http:v1 .
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/dock%20build%20.png)
    
 
 8. Check if the image is created:
   
     docker images
     
-
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/dock%20image%20http.png)
 9. Run the Docker container:
    
     docker run -d --rm --name karlvalcourtweb -p 90:80 dock-http:v1
 
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/docker%20run%20for%20container%20.png)
 
     Alternatively, you can start the container using Docker Desktop.
+
+https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/dock-http%20image.png
 
 10. Access the web server in your browser:
     - Type `localhost:90` in the address bar.
     - Or check the ports section in Docker Desktop.
+
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/localhost%2C90.png)
+
+![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/start%20browser%20from%20play%20button%20.png)
 
 11. Congratulations! You have successfully deployed your Apache Webserver using Docker. 
 
