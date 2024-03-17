@@ -75,9 +75,8 @@ https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20picture
 
 10. Access the web server in your browser:
     - Type `localhost:90` in the address bar.
-    - Or check the ports section in Docker Desktop.
-
 ![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/localhost%2C90.png)
+    - Or check the ports section in Docker Desktop.
 
 ![](https://github.com/karlkarl281995/dock-http/blob/main/dock-http%20w%3A%20pictures/start%20browser%20from%20play%20button%20.png)
 
