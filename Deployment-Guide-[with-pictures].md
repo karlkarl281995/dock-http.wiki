@@ -12,7 +12,7 @@
 dock-http w: pictures/git clone.png
 
 
-https://github.com/karlkarl281995/dock-http/blob/main/img/git-clone.png
+https://github.com/karlkarl281995/dock-http/blob/main/img/localhost,90.png
     
 
 3. Change directory to `dock-http`:
